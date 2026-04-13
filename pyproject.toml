@@ -1,0 +1,13 @@
+[project]
+name = "llm-master"
+version = "0.1.0"
+description = "A raising simulation TUI game for LLMs"
+requires-python = ">=3.11"
+dependencies = ["textual>=0.50.0"]
+
+[project.scripts]
+llm-master = "llm_master:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
